@@ -1,5 +1,7 @@
 # BARNES Assets
 
+- [Людмила Белоусова на интерьерном фоне CTA — обычное наложение исходного портрета ·26.11.2026](portraits/ludmila-belousova/cta-interior/README.md).
+
 - [Собственники — коммерческая недвижимость: десять новых самостоятельных иллюстраций ·13.11.2026](owner-commercial/editorial/README.md).
 
 - [Собственники — загород: 12 собственных изображений ·13.11.2026](owner-country/editorial/README.md).
