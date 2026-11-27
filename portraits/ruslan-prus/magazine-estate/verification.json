@@ -89,20 +89,24 @@
   "changedPixels": 72761,
   "outputs": {
     "ruslan-prus-barn-estate.png": {
-      "bytes": 869536,
-      "sha256": "d9ce579ad8b2172b1434c537a40b05d704d1ce2eac4c96f0f32563da438b44a1"
+      "bytes": 864169,
+      "sha256": "3daa70664357bd639166624aed8b33c3c8b89fa62e426d324a258f84bfc8cae2"
     },
     "journal-edit-mask.png": {
       "bytes": 3294,
       "sha256": "99c4827ed8bfb178093c231b4888bb5ac0af98eea165ed36a376e563767403e8"
     },
     "cover-artwork.png": {
-      "bytes": 2795380,
-      "sha256": "62ff33de2eb48c95584fd35b12658a6b72a668e0611b93af4514fbfc5d504dc7"
+      "bytes": 2467686,
+      "sha256": "784cf3541dff6bb2ec0cb20f7593afd0de729d30d2c3099b2febf2859f957e16"
     },
     "ruslan-prus-barn-estate.webp": {
-      "bytes": 547054,
-      "sha256": "8ac246009aa1b32ce0dcd1cc35903491bdb1c23d9a9036ecf5e046c3d4fc967a"
+      "bytes": 532670,
+      "sha256": "428049a58327731badcb26093c73751f7a56441a49497eb2faf348da99d30992"
+    },
+    "journal-photo-mask.png": {
+      "bytes": 2718,
+      "sha256": "c801e1101839b7fd5f5761431a755af85ddee6f237640ebacda7c55d97478eca"
     }
   },
   "contourCorrection": {
@@ -186,5 +190,17 @@
     "changesConfinedToMaskBoundaryCorrection": true,
     "allPixelsOutsideNewMaskMatchOriginal": true,
     "alphaUnchanged": true
+  },
+  "photoColorCorrection": {
+    "date": "2026-11-27",
+    "baseCommit": "0da650a53986c886d8fe13b9e3d8231a7df3918c",
+    "saturation": 0.55,
+    "brightness": 0.9,
+    "contrast": 0.95,
+    "coverPhotoStartRow": 250,
+    "changedPortraitPixels": 57689,
+    "allPixelsOutsidePhotoMaskUnchanged": true,
+    "mastheadAndAlphaPreserved": true,
+    "noGeneration": true
   }
 }

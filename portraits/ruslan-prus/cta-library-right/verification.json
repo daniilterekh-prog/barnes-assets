@@ -1,7 +1,7 @@
 {
   "checkedAt": "2026-11-27",
   "portraitSource": "portraits/cutouts/ruslan-prus.png",
-  "portraitSHA256": "d9ce579ad8b2172b1434c537a40b05d704d1ce2eac4c96f0f32563da438b44a1",
+  "portraitSHA256": "3daa70664357bd639166624aed8b33c3c8b89fa62e426d324a258f84bfc8cae2",
   "backgroundSource": "User attachment codex-clipboard-f21e9207-d490-4fda-b7e3-4334874474fa.png; pixels identical to portraits/ludmila-belousova/cta-right/background.png",
   "backgroundSHA256": "a9be0c8838bece5e5994a16d5825756b916a5a47d7690fbc89878bf0a22258ea",
   "method": "Uniform portrait resize and alpha composite only. No generation, retouch, filters, magazine edit, relighting or background changes.",
@@ -21,15 +21,20 @@
   "pngAndWebpLosslessPixelsVerified": true,
   "outputs": {
     "ruslan-cta-library-right.webp": {
-      "bytes": 1422366,
-      "sha256": "9f256b9fe46d1a04506813a10bf8f1bce9bed15d5cb3b29404b2c9eb0c06c583"
+      "bytes": 1405036,
+      "sha256": "b1874bfd214c9669be2387740453fc60017220201b8cfb52beb489dbee3ef99b"
     },
     "ruslan-cta-library-right.png": {
-      "bytes": 1967123,
-      "sha256": "b114278ba113f937dc0df6c9d43333af24f1dd3832893f6c3965e9bdcc6378c7"
+      "bytes": 1962596,
+      "sha256": "b7650a82af862360c3581495bf997a5bce6f6a821e8fd2227a90f3c7ca8c77e1"
     }
   },
   "journalContourCleaned": true,
   "portraitBeforeContourCorrectionCommit": "5ec6e6f11fb9e481197b3594a9a6731a315e0302",
-  "portraitSourceRevision": "Contour-corrected portrait in this same commit; see ../magazine-estate/verification.json"
+  "portraitSourceRevision": "Contour-corrected portrait in this same commit; see ../magazine-estate/verification.json",
+  "journalPhotoColorCorrection": {
+    "saturation": 0.55,
+    "brightness": 0.9,
+    "contrast": 0.95
+  }
 }

@@ -54,12 +54,13 @@
         255
       ],
       "fullyTransparentPixels": 343970,
-      "sha256": "d9ce579ad8b2172b1434c537a40b05d704d1ce2eac4c96f0f32563da438b44a1",
+      "sha256": "3daa70664357bd639166624aed8b33c3c8b89fa62e426d324a258f84bfc8cae2",
       "sourceBytesPreserved": false,
       "journalCoverUpdated": true,
       "portraitOutsideJournalAndAlphaPreserved": true,
       "editVerification": "../ruslan-prus/magazine-estate/verification.json",
-      "journalContourCleaned": true
+      "journalContourCleaned": true,
+      "journalPhotoTonedDown": true
     }
   ],
   "alinaExtraction": {
