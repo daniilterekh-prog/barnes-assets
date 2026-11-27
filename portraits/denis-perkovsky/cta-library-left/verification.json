@@ -4,7 +4,7 @@
   "portraitSHA256": "67407f0782c9dff06729281acbaea309f9e5e6c450a1571217df09e2561a5c6a",
   "backgroundSource": "User attachment download (2).webp",
   "backgroundSHA256": "c001b5ccd61640243da2951d9cedcdefe1dede88e5c6167e547ea201579f8bfd",
-  "method": "Local U2Net alpha segmentation only, then uniform resize and alpha composite. Portrait RGB unchanged. No generation, retouch or magazine text changes.",
+  "method": "U2Net alpha segmentation with original-pixel black-background mask correction for the hanging sleeve and hand; uniform resize and alpha composite. RGB unchanged; no generation or retouch.",
   "modelMD5": "60024c5c889badc19c04ad937298a77b",
   "canvas": [
     1672,
@@ -24,20 +24,34 @@
   "pngAndWebpLosslessPixelsVerified": true,
   "outputs": {
     "denis-cta-library-left.png": {
-      "sha256": "2524d0e43e854e9195d5ca4214a8b07cf628da6938d55bbc74a60ea8c0e708ff",
-      "bytes": 1841221
+      "sha256": "20627e3358943eb86e6a794e8106dfc3ff76052181661fb3368de66386ca02a3",
+      "bytes": 1841737
     },
     "portrait-cutout.png": {
-      "sha256": "f3aea2d67c382d85f56b1d78530dca80d6ec30391a57c9418040373007b94b6c",
-      "bytes": 1628969
+      "sha256": "3156c4b99106973f608fe72c5b5aa6777a05227919997f401c414b36327363fd",
+      "bytes": 1609545
     },
     "source.png": {
       "sha256": "67407f0782c9dff06729281acbaea309f9e5e6c450a1571217df09e2561a5c6a",
       "bytes": 1486756
     },
     "denis-cta-library-left.webp": {
-      "sha256": "80119213dca827f946771b4d36d4b6ee9e8bcb86550a765e8aea6934c540726c",
-      "bytes": 1321240
+      "sha256": "a3e33f1c3f0f1a8f5778f1e832f92354daf1f44f8d0596faeaab1f136a632fd2",
+      "bytes": 1319924
     }
+  },
+  "handMaskCorrection": {
+    "date": "2026-11-27",
+    "cause": "U2Net made hanging sleeve partly transparent (sample alpha121-180 of255), visually separating the hand.",
+    "region": [
+      650,
+      650,
+      1086,
+      1448
+    ],
+    "rule": "Foreground=max(R,G,B)>12, largest connected silhouette, 3px speckle cleanup and enclosed hole fill; source border background max channel<=1",
+    "sleeveAndHandSampleAlpha": 255,
+    "portraitRGBUnchanged": true,
+    "alphaOutsideRegionUnchanged": true
   }
 }
