@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-11-27",
+  "portraitSource": "portraits/cutouts/ruslan-prus.png",
+  "portraitSourceCommit": "5ec6e6f11fb9e481197b3594a9a6731a315e0302",
+  "portraitSHA256": "af1006afce5dfcd151d19e0b1b727efce40221cf5c6eebee8a433ec5572dbcaf",
+  "backgroundSource": "User attachment codex-clipboard-f21e9207-d490-4fda-b7e3-4334874474fa.png; pixels identical to portraits/ludmila-belousova/cta-right/background.png",
+  "backgroundSHA256": "a9be0c8838bece5e5994a16d5825756b916a5a47d7690fbc89878bf0a22258ea",
+  "method": "Uniform portrait resize and alpha composite only. No generation, retouch, filters, magazine edit, relighting or background changes.",
+  "canvas": [
+    1672,
+    941
+  ],
+  "portraitSize": [
+    883,
+    941
+  ],
+  "portraitOffset": [
+    790,
+    0
+  ],
+  "left790PixelsUnchanged": true,
+  "pngAndWebpLosslessPixelsVerified": true,
+  "outputs": {
+    "ruslan-cta-library-right.webp": {
+      "bytes": 1422184,
+      "sha256": "6cba294ef503fb3f72599bc12bf31114ab0f091c1e5ad11f915b0667194d5a32"
+    },
+    "ruslan-cta-library-right.png": {
+      "bytes": 1967364,
+      "sha256": "e337c400c494bd8e94652f92e5b4db85fde6d2c11f3d42fbacdf8e9fed054468"
+    }
+  }
+}
