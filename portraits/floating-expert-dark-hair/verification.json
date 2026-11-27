@@ -27,5 +27,21 @@
       "sha256": "e80e2581f6a885e0be344a09c2315ff1635889faffdc144e0bde5a1a34391e77",
       "bytes": 555904
     }
+  },
+  "webpConversion": {
+    "date": "2026-11-27",
+    "method": "Pillow WebP lossless, method6, exact=True",
+    "pixelEqualityVerified": true,
+    "circleTransparencyPreserved": true,
+    "files": {
+      "expert-avatar-square.webp": {
+        "bytes": 388658,
+        "sha256": "f6809c635a0de60175f88dc0ef79a78d1f371c0fd1e959e582b6e2e63eeb25d6"
+      },
+      "expert-avatar-circle.webp": {
+        "bytes": 418826,
+        "sha256": "c54410410dd6bdccbe949c458a08f63cf960ee7f2c51f0a93825b5f0ed2ecb20"
+      }
+    }
   }
 }

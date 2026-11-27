@@ -1,6 +1,6 @@
 # BARNES Assets
 
-- [Аватар эксперта с интерьерным фоном: круглый и квадратный PNG ·27.11.2026](portraits/floating-expert-dark-hair/README.md).
+- [Аватар эксперта с интерьерным фоном: круглый и квадратный PNG/WebP ·27.11.2026](portraits/floating-expert-dark-hair/README.md).
 
 - [Собственники — загород: CTA Елены Картавцевой и WebP-комплект страницы ·27.11.2026](owner-country/README.md).
 
