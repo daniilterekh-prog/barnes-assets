@@ -29,5 +29,26 @@
       "sha256": "8046230ed02c6b0b1e61b5622dc15935bf1ea6d765f45f6b3196a824c4aaa2b2",
       "bytes": 1258210
     }
+  },
+  "mirroredBackground": {
+    "date": "2026-11-27",
+    "operation": "Horizontal mirror only; no generation, resizing or color changes",
+    "sourceSHA256": "7ff8580da893b49b00f2c85967d965b0c6260eb708fa19b6cc99e8368d2bb193",
+    "size": [
+      1672,
+      941
+    ],
+    "doubleMirrorEqualsSource": true,
+    "pngAndWebpPixelsVerified": true,
+    "files": {
+      "background-mirrored.webp": {
+        "sha256": "c001b5ccd61640243da2951d9cedcdefe1dede88e5c6167e547ea201579f8bfd",
+        "bytes": 1247466
+      },
+      "background-mirrored.png": {
+        "sha256": "8efb6e51c768052b45b4ab0fc7e774e17f6a9c8d03b18537e3c1566a4aa13dd6",
+        "bytes": 1948686
+      }
+    }
   }
 }
