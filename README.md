@@ -1,5 +1,7 @@
 # BARNES Assets
 
+- [Алина Медведева: квадратный WebP-аватар с интерьерным фоном ·27.11.2026](portraits/alina-medvedeva/floating-avatar/README.md).
+
 - [Аватар эксперта с интерьерным фоном: круглый и квадратный PNG/WebP ·27.11.2026](portraits/floating-expert-dark-hair/README.md).
 
 - [Собственники — загород: CTA Елены Картавцевой и WebP-комплект страницы ·27.11.2026](owner-country/README.md).

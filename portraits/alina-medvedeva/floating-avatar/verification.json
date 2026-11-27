@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-11-27",
+  "portraitSource": "portraits/cutouts/alina-medvedeva.png",
+  "portraitSHA256": "a2c410722158fb572944543395e660ba2dcc273a81e329d3f1606ad04ca55dbe",
+  "backgroundSource": "owner-sale-spb/editorial/webp/cta-residence.webp",
+  "backgroundSHA256": "1f103dc29cf91ea0db60c640c95d06ebd0626ca90ba26d86d99cd0413b215765",
+  "method": "Uniform resize, crop and alpha composite only. No generation, retouch, filters or relighting. Lossless WebP.",
+  "size": [
+    640,
+    640
+  ],
+  "portraitScale": 1.3,
+  "portraitOffset": [
+    -47,
+    13
+  ],
+  "opaquePortraitPixelsPreservedAfterResize": true,
+  "webpLosslessPixelsVerified": true,
+  "outputSHA256": "e877387e3f8f919894e58460909f8dc52490cac789d7869eb2f2929da258099f",
+  "bytes": 343974
+}
