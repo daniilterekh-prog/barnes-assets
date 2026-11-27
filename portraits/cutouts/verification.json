@@ -54,8 +54,11 @@
         255
       ],
       "fullyTransparentPixels": 343970,
-      "sha256": "205fdca0ec62349d368d95f71d0fc8c4a662bdc9c86d7349e0c224e729f7d209",
-      "sourceBytesPreserved": true
+      "sha256": "af1006afce5dfcd151d19e0b1b727efce40221cf5c6eebee8a433ec5572dbcaf",
+      "sourceBytesPreserved": false,
+      "journalCoverUpdated": true,
+      "portraitOutsideJournalAndAlphaPreserved": true,
+      "editVerification": "../ruslan-prus/magazine-estate/verification.json"
     }
   ],
   "alinaExtraction": {

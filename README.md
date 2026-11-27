@@ -1,5 +1,7 @@
 # BARNES Assets
 
+- [Руслан Прус: журнал BARN Estate с виллой как у Дениса, без изменения портрета ·27.11.2026](portraits/ruslan-prus/magazine-estate/README.md).
+
 - [Денис Перковский слева на фоне библиотеки: PNG и WebP ·27.11.2026](portraits/denis-perkovsky/cta-library-left/README.md).
 
 - [Алина Медведева: предоставленный пользователем WebP для CTA ·27.11.2026](portraits/alina-medvedeva/cta/README.md).

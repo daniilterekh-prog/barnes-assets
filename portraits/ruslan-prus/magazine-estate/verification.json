@@ -1,0 +1,88 @@
+{
+  "checkedAt": "2026-11-27",
+  "sourceURL": "https://raw.githubusercontent.com/daniilterekh-prog/barnes-assets/main/portraits/cutouts/ruslan-prus.png",
+  "sourceCommit": "fe36fb03580497f59b93bde3d392d15724b5b0f1",
+  "sourceSHA256": "205fdca0ec62349d368d95f71d0fc8c4a662bdc9c86d7349e0c224e729f7d209",
+  "donorReference": "portraits/denis-perkovsky/cta-library-left/source.png",
+  "coverArtwork": "Built-in image_gen generated flat BARN Estate cover from Denis reference; see prompt.txt. Only cover generated, not Ruslan portrait.",
+  "method": "Perspective warp of separate cover within journal-only mask, with original sleeve occlusion and alpha preserved",
+  "magazineQuad": [
+    [
+      303.0,
+      599.0
+    ],
+    [
+      563.0,
+      612.0
+    ],
+    [
+      546.0,
+      959.0
+    ],
+    [
+      286.0,
+      946.0
+    ]
+  ],
+  "occlusionPolygon": [
+    [
+      260,
+      837
+    ],
+    [
+      289,
+      837
+    ],
+    [
+      298,
+      850
+    ],
+    [
+      308,
+      860
+    ],
+    [
+      321,
+      873
+    ],
+    [
+      337,
+      884
+    ],
+    [
+      345,
+      889
+    ],
+    [
+      260,
+      889
+    ]
+  ],
+  "size": [
+    834,
+    889
+  ],
+  "portraitPixelsOutsideMaskUnchanged": true,
+  "faceAndUpperBodyPixelsUnchanged": true,
+  "alphaChannelUnchanged": true,
+  "pngAndWebpLosslessPixelsVerified": true,
+  "changedPixels": 72761,
+  "outputs": {
+    "ruslan-prus-barn-estate.png": {
+      "bytes": 869655,
+      "sha256": "af1006afce5dfcd151d19e0b1b727efce40221cf5c6eebee8a433ec5572dbcaf"
+    },
+    "journal-edit-mask.png": {
+      "bytes": 2199,
+      "sha256": "1c63c7fd5e0c1e9c438ba064b8e6a5e4815091b924017450fb42b041d2882885"
+    },
+    "cover-artwork.png": {
+      "bytes": 2795380,
+      "sha256": "62ff33de2eb48c95584fd35b12658a6b72a668e0611b93af4514fbfc5d504dc7"
+    },
+    "ruslan-prus-barn-estate.webp": {
+      "bytes": 547012,
+      "sha256": "703738d65b2d45aa13d4514934dbd8a1fc59d30471cba220deb29fa16f2ca9d6"
+    }
+  }
+}
