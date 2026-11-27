@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-11-27",
+  "portraitSource": "User attachment db7e3c7d-7e3f-46e8-87f8-589aca01ce41.png",
+  "portraitSHA256": "67407f0782c9dff06729281acbaea309f9e5e6c450a1571217df09e2561a5c6a",
+  "backgroundSource": "User attachment download (2).webp",
+  "backgroundSHA256": "c001b5ccd61640243da2951d9cedcdefe1dede88e5c6167e547ea201579f8bfd",
+  "method": "Local U2Net alpha segmentation only, then uniform resize and alpha composite. Portrait RGB unchanged. No generation, retouch or magazine text changes.",
+  "modelMD5": "60024c5c889badc19c04ad937298a77b",
+  "canvas": [
+    1672,
+    941
+  ],
+  "portraitSize": [
+    675,
+    900
+  ],
+  "portraitOffset": [
+    85,
+    41
+  ],
+  "sourceRGBPreservedInCutout": true,
+  "opaquePortraitPixelsPreservedAfterResize": true,
+  "rightAreaUnchanged": true,
+  "pngAndWebpLosslessPixelsVerified": true,
+  "outputs": {
+    "denis-cta-library-left.png": {
+      "sha256": "2524d0e43e854e9195d5ca4214a8b07cf628da6938d55bbc74a60ea8c0e708ff",
+      "bytes": 1841221
+    },
+    "portrait-cutout.png": {
+      "sha256": "f3aea2d67c382d85f56b1d78530dca80d6ec30391a57c9418040373007b94b6c",
+      "bytes": 1628969
+    },
+    "source.png": {
+      "sha256": "67407f0782c9dff06729281acbaea309f9e5e6c450a1571217df09e2561a5c6a",
+      "bytes": 1486756
+    },
+    "denis-cta-library-left.webp": {
+      "sha256": "80119213dca827f946771b4d36d4b6ee9e8bcb86550a765e8aea6934c540726c",
+      "bytes": 1321240
+    }
+  }
+}
