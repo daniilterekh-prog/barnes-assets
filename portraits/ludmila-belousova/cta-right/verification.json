@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-11-27",
+  "portraitSource": "User attachment ludmila-belousova.png; identical to portraits/cutouts/ludmila-belousova.png",
+  "portraitSHA256": "ea7a8a7b298332cdcb6fd699ca180b90dd896e75435e20830b1a4a901fc4131b",
+  "backgroundSource": "User attachment 57d1e5a7-3300-4c83-ac65-95e57397514d.png",
+  "backgroundSHA256": "7ff8580da893b49b00f2c85967d965b0c6260eb708fa19b6cc99e8368d2bb193",
+  "method": "Uniform resize and alpha composite only. No generation, retouch, filters or relighting. Background unchanged.",
+  "canvas": [
+    1672,
+    941
+  ],
+  "portraitSize": [
+    720,
+    900
+  ],
+  "portraitOffset": [
+    925,
+    41
+  ],
+  "left925PixelsUnchanged": true,
+  "opaquePortraitPixelsPreservedAfterResize": true,
+  "pngAndWebpLosslessPixelsVerified": true,
+  "outputs": {
+    "ludmila-cta-right.png": {
+      "sha256": "a30f1a1abd9c185c8fd905b031496b1a208fcf0f1dbebc07546e2956142e4857",
+      "bytes": 1746519
+    },
+    "ludmila-cta-right.webp": {
+      "sha256": "8046230ed02c6b0b1e61b5622dc15935bf1ea6d765f45f6b3196a824c4aaa2b2",
+      "bytes": 1258210
+    }
+  }
+}

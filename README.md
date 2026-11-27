@@ -1,5 +1,7 @@
 # BARNES Assets
 
+- [Людмила Белоусова справа на пользовательском фоне CTA: PNG и WebP ·27.11.2026](portraits/ludmila-belousova/cta-right/README.md).
+
 - [Алина Медведева: квадратный WebP-аватар с интерьерным фоном ·27.11.2026](portraits/alina-medvedeva/floating-avatar/README.md).
 
 - [Аватар эксперта с интерьерным фоном: круглый и квадратный PNG/WebP ·27.11.2026](portraits/floating-expert-dark-hair/README.md).
