@@ -1,5 +1,7 @@
 # BARNES Assets
 
+- [Четыре эксперта CTA: отдельные вырезанные PNG с прозрачным фоном ·27.11.2026](portraits/cutouts/README.md).
+
 - [Людмила Белоусова на интерьерном фоне CTA — обычное наложение исходного портрета ·26.11.2026](portraits/ludmila-belousova/cta-interior/README.md).
 
 - [Собственники — коммерческая недвижимость: десять новых самостоятельных иллюстраций ·13.11.2026](owner-commercial/editorial/README.md).

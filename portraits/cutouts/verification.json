@@ -1,0 +1,90 @@
+{
+  "checkedAt": "2026-11-27",
+  "files": [
+    {
+      "file": "denis-perkovsky.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "fullyTransparentPixels": 796288,
+      "sha256": "43d6acbeeb876582117887df7e65cdb79e77a0f48b83cd72d44da8210145979d",
+      "sourceBytesPreserved": true
+    },
+    {
+      "file": "ludmila-belousova.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 661664,
+      "sha256": "ea7a8a7b298332cdcb6fd699ca180b90dd896e75435e20830b1a4a901fc4131b",
+      "sourceBytesPreserved": true
+    },
+    {
+      "file": "alina-medvedeva.png",
+      "size": [
+        582,
+        780
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 165318,
+      "sha256": "a2c410722158fb572944543395e660ba2dcc273a81e329d3f1606ad04ca55dbe",
+      "sourceBytesPreserved": true
+    },
+    {
+      "file": "ruslan-prus.png",
+      "size": [
+        834,
+        889
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "fullyTransparentPixels": 343970,
+      "sha256": "205fdca0ec62349d368d95f71d0fc8c4a662bdc9c86d7349e0c224e729f7d209",
+      "sourceBytesPreserved": true
+    }
+  ],
+  "alinaExtraction": {
+    "source": "barn-estate-homepage-clone/kommercheskaya-nedvizhimost/assets/cta-alina-unified-v2.png",
+    "sourceSHA256": "26705fca80cce4b4390db139f294e66e737002a261b89d98783a6f07e5300a12",
+    "sourceCrop": [
+      130,
+      0,
+      820,
+      809
+    ],
+    "trimWithinCrop": [
+      60,
+      29,
+      642,
+      809
+    ],
+    "outputSize": [
+      582,
+      780
+    ],
+    "RGBUnchanged": true,
+    "method": "U2Net segmentation alpha mask only; source RGB pixels copied unchanged; no generation or retouch",
+    "modelURL": "https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2net.onnx",
+    "modelMD5": "60024c5c889badc19c04ad937298a77b",
+    "outputSHA256": "a2c410722158fb572944543395e660ba2dcc273a81e329d3f1606ad04ca55dbe",
+    "alphaExtrema": [
+      0,
+      255
+    ]
+  }
+}
