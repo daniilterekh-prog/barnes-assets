@@ -27,30 +27,50 @@
   "occlusionPolygon": [
     [
       260,
-      837
+      830
     ],
     [
-      289,
-      837
+      275,
+      845
     ],
     [
-      298,
-      850
+      285,
+      849
     ],
     [
-      308,
-      860
+      292,
+      853
     ],
     [
-      321,
-      873
+      300,
+      857
     ],
     [
-      337,
+      310,
+      862
+    ],
+    [
+      320,
+      868
+    ],
+    [
+      330,
+      873.5
+    ],
+    [
+      340,
+      879
+    ],
+    [
+      350,
       884
     ],
     [
-      345,
+      360,
+      888.5
+    ],
+    [
+      362,
       889
     ],
     [
@@ -69,20 +89,102 @@
   "changedPixels": 72761,
   "outputs": {
     "ruslan-prus-barn-estate.png": {
-      "bytes": 869655,
-      "sha256": "af1006afce5dfcd151d19e0b1b727efce40221cf5c6eebee8a433ec5572dbcaf"
+      "bytes": 869536,
+      "sha256": "d9ce579ad8b2172b1434c537a40b05d704d1ce2eac4c96f0f32563da438b44a1"
     },
     "journal-edit-mask.png": {
-      "bytes": 2199,
-      "sha256": "1c63c7fd5e0c1e9c438ba064b8e6a5e4815091b924017450fb42b041d2882885"
+      "bytes": 3294,
+      "sha256": "99c4827ed8bfb178093c231b4888bb5ac0af98eea165ed36a376e563767403e8"
     },
     "cover-artwork.png": {
       "bytes": 2795380,
       "sha256": "62ff33de2eb48c95584fd35b12658a6b72a668e0611b93af4514fbfc5d504dc7"
     },
     "ruslan-prus-barn-estate.webp": {
-      "bytes": 547012,
-      "sha256": "703738d65b2d45aa13d4514934dbd8a1fc59d30471cba220deb29fa16f2ca9d6"
+      "bytes": 547054,
+      "sha256": "8ac246009aa1b32ce0dcd1cc35903491bdb1c23d9a9036ecf5e046c3d4fc967a"
     }
+  },
+  "contourCorrection": {
+    "date": "2026-11-27",
+    "cause": "Old paper strip remained at top edge; sleeve occlusion was coarse and left old-cover fragments.",
+    "frontMaskPolygon": [
+      [
+        302.6,
+        596.6
+      ],
+      [
+        565.1,
+        610.4
+      ],
+      [
+        551.9,
+        889
+      ],
+      [
+        288.7,
+        889
+      ]
+    ],
+    "armOcclusionPolygon": [
+      [
+        260,
+        830
+      ],
+      [
+        275,
+        845
+      ],
+      [
+        285,
+        849
+      ],
+      [
+        292,
+        853
+      ],
+      [
+        300,
+        857
+      ],
+      [
+        310,
+        862
+      ],
+      [
+        320,
+        868
+      ],
+      [
+        330,
+        873.5
+      ],
+      [
+        340,
+        879
+      ],
+      [
+        350,
+        884
+      ],
+      [
+        360,
+        888.5
+      ],
+      [
+        362,
+        889
+      ],
+      [
+        260,
+        889
+      ]
+    ],
+    "maskCoverageSupersampling": 8,
+    "artworkPerspectiveRegistrationUnchanged": true,
+    "pixelsChangedFromPreviousResult": 2097,
+    "changesConfinedToMaskBoundaryCorrection": true,
+    "allPixelsOutsideNewMaskMatchOriginal": true,
+    "alphaUnchanged": true
   }
 }
