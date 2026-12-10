@@ -130,9 +130,18 @@
  document.body.append(sheet);
  for(const a of document.querySelectorAll('#header .header-contacts a'))sheet.querySelector('.opus-methods').append(a.cloneNode(true));
  sheet.addEventListener('click',e=>{if(e.target===sheet||e.target.closest('button,a'))sheet.close()});
- const cta=document.createElement('button');cta.id='opus-mobile';cta.className='action';cta.textContent='Связаться с экспертом';cta.setAttribute('aria-haspopup','dialog');document.body.append(cta);
+ const cta=document.createElement('button');cta.id='opus-mobile';cta.hidden=true;cta.className='action';cta.textContent='Связаться с экспертом';cta.setAttribute('aria-haspopup','dialog');document.body.append(cta);
  cta.onclick=()=>sheet.showModal();
- const sync=()=>{let r=find('#contact').getBoundingClientRect();cta.hidden=r.top<innerHeight&&r.bottom>0};
- addEventListener('scroll',sync,{passive:true});addEventListener('resize',sync);sync();
+ const hero = find('#hero');
+ const contact = find('#contact');
+ function syncContactButton() {
+   cta.hidden = !hero || hero.getBoundingClientRect().bottom > 0 ||
+     (contact && contact.getBoundingClientRect().top <= innerHeight);
+ }
+ addEventListener('scroll', syncContactButton, {passive: true});
+ addEventListener('resize', syncContactButton);
+ addEventListener('pageshow', syncContactButton);
+ if (hero) new ResizeObserver(syncContactButton).observe(hero);
+ syncContactButton();
  find('#bm-dialog').addEventListener('close',()=>find('#bm-dialog .form-result').replaceChildren());
 })();

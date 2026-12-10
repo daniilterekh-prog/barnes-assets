@@ -214,41 +214,47 @@ body > .action:hover {
 .city-catalog-photo button:focus-visible { outline: 2px solid var(--button-red); outline-offset: 3px; }
 button.city-link { border: 1px solid var(--button-red); }
 @media (max-width: 760px) {
-  #hero .hero-split,
   #dossier .dossier-layout, #address .address-layout, #expert .expert-layout,
   #neighborhood .neighborhood-layout, #architecture > .wrap, #agency .agency-layout {
     display: flex; flex-direction: column; align-items: stretch; gap: 1rem;
   }
-  #hero .hero-copy, #hero .intro, #dossier .dossier-layout > div, #dossier .intro,
+  #dossier .dossier-layout > div, #dossier .intro,
   #address .address-layout > div:not(.address-map), #address .intro,
   #expert .expert-copy, #expert .intro, #neighborhood .neighborhood-layout > div,
   #neighborhood .intro, #architecture .intro, #agency .agency-layout > div, #agency .intro {
     display: contents;
   }
-  #page :is(#hero,#dossier,#address,#expert,#neighborhood,#architecture,#agency) .intro > .eyebrow {
+  #page :is(#dossier,#address,#expert,#neighborhood,#architecture,#agency) .intro > .eyebrow {
     order: -4; margin: 0;
   }
-  #page :is(#hero,#dossier,#address,#expert,#neighborhood,#architecture,#agency) .intro > :is(h1,h2) {
+  #page :is(#dossier,#address,#expert,#neighborhood,#architecture,#agency) .intro > :is(h1,h2) {
     order: -3; margin: 0;
   }
-  #hero .hero-picture, #dossier .dossier-layout > img, #address .address-map,
+  #dossier .dossier-layout > img, #address .address-map,
   #expert .expert-portrait, #neighborhood .neighborhood-layout > img, #architecture .gallery,
   #agency .agency-brand-mark { order: -2; margin: 0; }
   #architecture .gallery-controls { order: -1; margin: 0; }
-  #page :is(#hero,#dossier,#address,#expert,#neighborhood,#architecture,#agency) .lead { margin: 0; }
+  #page :is(#dossier,#address,#expert,#neighborhood,#architecture,#agency) .lead { margin: 0; }
   #hero .hero-split {
-    padding: calc(var(--bm-header-height, 88px) + 1.5rem) var(--pad) 2.5rem;
-    min-height: 0; color: var(--ink); background: #fff;
+    position: relative; isolation: isolate; display: block;
+    min-height: 100svh; background: #252321; color: white;
   }
-  #hero .hero-split::before { content: none; }
-  #hero .hero-split .hero-picture {
-    position: relative; inset: auto; width: 100%; height: auto; aspect-ratio: 3 / 2;
+  #hero .hero-picture, #hero .hero-picture img {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; object-position: center 40%; z-index: 0;
   }
-  #hero .hero-split .hero-picture img { display: block; width: 100%; height: 100%; object-fit: cover; }
-  #hero .hero-split :is(.eyebrow,.lead,.hero-bottom) { color: var(--ink); }
-  #hero .hero-split .hero-bottom { margin: 0; }
-  .bm-overlay-header #header.hero-light { background: #fff; color: var(--ink); border-color: var(--line); }
-  .bm-overlay-header #header.hero-light .logo { filter: none; }
+  #hero .hero-split::before {
+    content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background: linear-gradient(180deg, rgb(0 0 0 / 58%), rgb(0 0 0 / 18%) 30%, rgb(0 0 0 / 76%));
+  }
+  #hero .hero-copy {
+    position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: flex-end;
+    min-height: inherit; padding: calc(var(--bm-header-height, 88px) + 2rem) var(--pad) max(2rem, env(safe-area-inset-bottom));
+  }
+  #hero .hero-copy :is(.eyebrow, h1, .lead, .hero-bottom) { color: white; }
+  #hero .hero-bottom { margin-top: 1.5rem; }
+  .bm-overlay-header #header.hero-light:not(.is-filled) { background: transparent; color: white; border-color: #ffffff30; }
+  .bm-overlay-header #header.hero-light:not(.is-filled) .logo { filter: brightness(0) invert(1); }
   #expert .expert-portrait {
     display: flex; align-items: center; gap: 1rem; padding: 0; border: 0; max-width: none;
   }

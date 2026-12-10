@@ -33,5 +33,9 @@ body .action svg:not(.keep){display:none}
 #opus-connect::backdrop,#bm-dialog::backdrop{background:#18161294}
 html:has(dialog[open]){overflow:hidden}
 @media(max-width:920px){#opus-plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){#opus-plans{grid-template-columns:minmax(0,1fr)}.bm-floating-expert{display:none!important}body{padding-bottom:84px}#opus-mobile:not([hidden]){display:flex!important;justify-content:center;position:fixed;inset:auto 14px calc(10px + env(safe-area-inset-bottom));width:calc(100% - 28px);z-index:44;min-height:54px;font-size:16px;box-shadow:0 4px 18px #17171724}#opus-connect{margin:auto auto 12px}#residences .opus-filters{display:grid;grid-template-columns:100%;gap:12px}#residences .opus-filters select{width:100%}#contact .resort-contact-layout{gap:28px}#contact .resort-contact-panel{padding:18px}#bm-dialog{padding:20px}#hero .hero-copy{padding-bottom:90px}}
+@media(max-width:700px){#opus-plans{grid-template-columns:minmax(0,1fr)}#residences .opus-filters{display:grid;grid-template-columns:100%;gap:12px}#residences .opus-filters select{width:100%}#contact .resort-contact-layout{gap:28px}#contact .resort-contact-panel{padding:18px}#bm-dialog{padding:20px}}
 @media(prefers-reduced-motion:no-preference){#opus-plans article,.opus-methods a{transition:border-color .2s ease,box-shadow .2s ease}#opus-plans article:hover,.opus-methods a:hover{border-color:#262626;box-shadow:0 8px 25px #1717170b}dialog[open]{animation:opus-rise .24s ease-out}@keyframes opus-rise{from{opacity:0;transform:translateY(10px)}}}
+
+@media (max-width: 760px) {
+ .bm-floating-expert{display:none!important}body{padding-bottom:84px}#opus-mobile:not([hidden]){display:flex!important;justify-content:center;position:fixed;inset:auto 14px calc(10px + env(safe-area-inset-bottom));width:calc(100% - 28px);z-index:44;min-height:54px;font-size:16px;box-shadow:0 4px 18px #17171724}#opus-connect{margin:auto auto 12px}
+}
