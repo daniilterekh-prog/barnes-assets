@@ -10,6 +10,18 @@
   const arrow = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
   const button = (text, cls = '', attrs = 'data-contact') => `<button type="button" class="action ${cls}" ${attrs}>${esc(text)}${arrow}</button>`;
   const intro = (c, h1 = false) => `<div class="intro"><p class="eyebrow">${esc(c.eyebrow)}</p><${h1 ? 'h1' : 'h2'}>${esc(c.heading).replace(/ —/g,'&nbsp;—')}</${h1 ? 'h1' : 'h2'}><p class="lead">${esc(c.body)}</p></div>`;
+  function heroIntro(c) {
+    const offer = V64_PROJECT.heroOffer;
+    const lot = V64_CATALOG.lots.find(item => item.id === offer.lotId);
+    let price = '';
+    if (lot?.offer?.price) {
+      const millions = (lot.offer.price / 1000000).toLocaleString('ru-RU', {maximumFractionDigits: 2});
+      const area = lot.square.toLocaleString('ru-RU');
+      price = `<p class="hero-price">Студия ${area} м² за ${millions} млн ₽</p>`;
+    }
+    const facts = offer.facts.map(fact => `<li>${esc(fact)}</li>`).join('');
+    return `<div class="intro"><p class="eyebrow">${esc(c.eyebrow)}</p><h1>${esc(c.heading)}</h1>${price}<ul class="hero-facts">${facts}</ul></div>`;
+  }
   const nav = () => '<nav aria-label="Разделы страницы"><a href="#dossier">О проекте</a><a href="#address">Расположение</a><a href="#residences">Резиденции</a></nav>';
   const topics = c => `<ol class="topics">${[1,2,3].map(n => `<li><span class="number">0${n}</span><h3>${esc(c['item'+n])}</h3></li>`).join('')}</ol>`;
   const architecture = ['residence-badaevsky.webp','residence-nicole.webp','residence-tishinsky.webp'];
@@ -20,9 +32,9 @@
   const renderers = {
     header(c,v) { return `<header class="page-header v${v}"><div class="header-top">${headerLogo()}<span class="header-caption">${esc(c.eyebrow)}</span>${v==='03'?`<details class="header-menu"><summary>Меню <span aria-hidden="true">☰</span></summary>${nav()}</details>`:nav()}${headerContacts()}</div>${v==='02'?`<div class="header-bottom"><span>${esc(c.heading)}</span><p>${esc(c.body)}</p></div>`:''}</header>`; },
     hero(c,v) { const image=photo('hero-building.webp','Архитектурный кадр из библиотеки BARNES · визуальный образец'); const actions=`<div class="actions">${button(c.cta)}${button(c.secondary,'text','data-scroll="residences"')}</div>`;
-      if(v==='01') return `<div class="hero-split"><div class="hero-copy">${intro(c,true)}${actions}<span class="hero-bottom">Вавилова 64 / Гагаринский район</span></div><div class="hero-picture">${image}</div></div>`;
-      if(v==='02') return `<div class="hero-panorama">${image}<div class="hero-copy">${intro(c,true)}${actions}</div></div>`;
-      return `<div class="wrap hero-editorial"><div class="hero-heading">${intro(c,true)}${actions}</div>${image}<p class="image-caption">Архитектура и город · визуальная коллекция BARNES</p></div>`;
+      if(v==='01') return `<div class="hero-split"><div class="hero-copy">${heroIntro(c)}${actions}</div><div class="hero-picture">${image}</div></div>`;
+      if(v==='02') return `<div class="hero-panorama">${image}<div class="hero-copy">${heroIntro(c)}${actions}</div></div>`;
+      return `<div class="wrap hero-editorial"><div class="hero-heading">${heroIntro(c)}${actions}</div>${image}<p class="image-caption">Архитектура и город · визуальная коллекция BARNES</p></div>`;
     },
     dossier(c,v) { const facts=`<dl class="facts">${[1,2,3,4].map(n=>{const [label,...value]=c['fact'+n].split('·');return `<div><dt>${esc(label)}</dt><dd>${esc(value.join('·') || c['fact'+n])}</dd></div>`}).join('')}</dl>`;
       return `<div class="wrap dossier-layout">${v==='01'?photo('final-cta.webp','Фасад и входная группа · визуальный образец BARNES'):''}<div>${intro(c)}${facts}</div></div>`;
@@ -32,7 +44,14 @@
     },
     address(c,v) { return `<div class="wrap address-layout"><div>${intro(c)}<p class="address-line">${esc(c.address)}</p><a class="map-link" href="https://yandex.ru/maps/?ll=37.549872,55.684099&amp;pt=37.549872,55.684099,pm2dbl&amp;z=17" target="_blank" rel="noopener">Открыть в Яндекс Картах</a></div>${v!=='01'?'<div class="address-map"><iframe title="Яндекс Карты · Вавилова 64" src="https://yandex.ru/map-widget/v1/?ll=37.549872,55.684099&amp;pt=37.549872,55.684099,pm2dbl&amp;z=17&amp;l=map" loading="lazy" allowfullscreen></iframe></div>':''}</div>`; },
     expert(c,v) { const image=photo('ruslan-pruss-expert.webp','Руслан Прус · руководитель департамента городской недвижимости BARNES','width="900" height="1188"'); return `<div class="wrap expert-layout"><figure class="expert-portrait">${image}<figcaption><strong>Руслан Прус</strong><span>Руководитель департамента городской недвижимости</span></figcaption></figure><div class="expert-copy">${intro(c)}${topics(c)}</div>${ctaStrip(c,'Эксперт BARN Estate')}</div>`; },
-    neighborhood(c,v) { return `<div class="wrap neighborhood-layout"><div>${intro(c)}${v==='03'?topics(c):''}</div>${photo('scenario-live.webp','Лобби и пространство отдыха · визуальный образец BARNES')}${v==='02'?`<p class="image-caption">${esc(c.item1)} / ${esc(c.item2)} / ${esc(c.item3)}</p>`:''}</div>`; },
+    neighborhood(c) {
+      const cards = V64_PROJECT.infrastructure.map(item => `<article class="infra-card">
+        <p class="eyebrow">${esc(item.label)}</p><h3>${esc(item.title)}</h3>
+        ${photo(item.image, item.title)}
+        ${item.paragraphs.map(text => `<p>${esc(text)}</p>`).join('')}
+      </article>`).join('');
+      return `<div class="wrap infra-section"><p class="eyebrow">${esc(c.eyebrow)}</p><h2>${esc(c.heading)}</h2><div class="infra-grid">${cards}</div></div>`;
+    },
     architecture(c,v) { const captions=[c.item1,c.item2,c.item3]; if(v==='01')return `<div class="wrap">${intro(c)}<div class="architecture-stage">${photo(architecture[0],captions[0]+' · визуальный образец BARNES','id="architecture-main"')}<div class="architecture-tabs" role="group" aria-label="Ракурсы архитектуры">${architecture.map((file,i)=>`<button type="button" data-architecture="${i}" aria-pressed="${i===0}"><span>0${i+1}</span>${esc(captions[i])}</button>`).join('')}</div></div></div>`;
       if(v==='02')return `<div class="wrap">${intro(c)}<div class="architecture-diptych">${architecture.slice(0,2).map((file,i)=>`<figure>${photo(file,captions[i]+' · визуальный образец BARNES')}<figcaption>${esc(captions[i])}</figcaption></figure>`).join('')}</div></div>`;
       return `<div class="wrap">${intro(c)}<div class="gallery" tabindex="0" aria-label="Галерея архитектуры">${architecture.map((file,i)=>`<figure>${photo(file,captions[i]+' · визуальный образец BARNES')}<figcaption>${esc(captions[i])}</figcaption></figure>`).join('')}</div><div class="gallery-controls"><button type="button" data-slide="-1" aria-label="Предыдущий кадр">←</button><button type="button" data-slide="1" aria-label="Следующий кадр">→</button></div></div>`;

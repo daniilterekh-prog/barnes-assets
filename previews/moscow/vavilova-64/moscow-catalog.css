@@ -276,3 +276,22 @@ button.city-link { border: 1px solid var(--button-red); }
   dialog:is(#opus-plan-dialog,#v64-plan-dialog) .lot-detail-panel { order: 1; }
   dialog:is(#opus-plan-dialog,#v64-plan-dialog) .action { order: 2; }
 }
+
+#hero .hero-price { margin: 0 0 .8rem; font-size: clamp(1.35rem, 2vw, 2.1rem); font-weight: 500; line-height: 1.2; color: inherit; }
+#hero .hero-facts { display: flex; flex-wrap: wrap; gap: .4rem 1rem; padding: 0; margin: 0; list-style: none; font-size: 1rem; line-height: 1.5; }
+#hero .hero-facts li { padding: 0; margin: 0; }
+#hero .hero-handover { margin: .6rem 0 0; font-size: 1rem; color: inherit; }
+#neighborhood .infra-section > h2 { margin: 0 0 clamp(1.5rem, 4vw, 4rem); }
+#neighborhood .infra-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 2.5rem); }
+#neighborhood .infra-card { min-width: 0; border-top: 1px solid var(--line); padding-top: 1rem; }
+#neighborhood .infra-card h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 1.7vw, 1.65rem); line-height: 1.22; }
+#neighborhood .infra-card figure { margin: 0; }
+#neighborhood .infra-card img { display: block; width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; }
+#neighborhood .infra-card figcaption { margin: .5rem 0 0; font-size: .85rem; }
+#neighborhood .infra-card p:not(.eyebrow) { margin: 1rem 0 0; line-height: 1.5; }
+@media(max-width:760px) {
+  #hero .hero-copy .intro { color: white; }
+  #hero .hero-facts { display: grid; gap: .2rem; }
+  #neighborhood .infra-grid { grid-template-columns: minmax(0,1fr); gap: 2rem; }
+  #neighborhood .infra-section > .intro { display: block; margin-bottom: 1.5rem; }
+}
